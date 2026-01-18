@@ -294,7 +294,7 @@ const BlogTop = () => {
             <div className="flex items-end">
               <button
                 type="submit"
-                className="w-full px-6 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700"
+                className="w-full px-6 py-2 bg-blue-900 text-white rounded-lg hover:bg-blue-700"
               >
                 {form.id ? "Update Category" : "Add Category"}
               </button>

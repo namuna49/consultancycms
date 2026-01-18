@@ -11,6 +11,8 @@ import EditPopularCourse from "./Components/PageComponents/PopularCourses/EditPo
 import ViewPopularCourse from "./Components/PageComponents/PopularCourses/ViewPopularCourse";
 import AddPopularCourse from "./Components/PageComponents/PopularCourses/AddPopularCourse";
 import Blog from "./Components/Page/Blog";
+import Services from "./Components/Page/Services";
+import StudyAbroad from "./Components/Page/StudyAbroad";
 
 function App() {
   return (
@@ -28,7 +30,10 @@ function App() {
         <Route path="edit/popularcourse/:id" element={<EditPopularCourse />} />
         <Route path="view/popularcourse/:id" element={<ViewPopularCourse />} />
 
+        <Route path="/services" element={<Services />} />
+
         <Route path="/blog" element={<Blog />} />
+        <Route path="/studyabroad" element={<StudyAbroad />} />
       </Route>
     </Routes>
   );

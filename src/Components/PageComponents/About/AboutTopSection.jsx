@@ -15,7 +15,6 @@ const AboutTopsection = () => {
   const [previewImage, setPreviewImage] = useState("");
 
   const fileUpload = (file, setFieldValue) => {
-    // For static version, just create local preview URL
     const imageUrl = URL.createObjectURL(file);
     setPreviewImage(imageUrl);
     setFieldValue("imageurl", imageUrl);
@@ -107,12 +106,12 @@ const AboutTopsection = () => {
                     </label>
                     <Field
                       name="title"
-                      className="mt-1 w-full rounded-lg border px-4 py-2.5 focus:ring-2 focus:ring-red-500 outline-none"
+                      className="mt-1 w-full rounded-lg border px-4 py-2.5 focus:ring-2 focus:ring-blue-500 outline-none"
                     />
                     <ErrorMessage
                       name="title"
                       component="div"
-                      className="text-red-500 text-xs mt-1"
+                      className="text-blue-500 text-xs mt-1"
                     />
                   </div>
 
@@ -128,7 +127,7 @@ const AboutTopsection = () => {
                     <ErrorMessage
                       name="subtitle"
                       component="div"
-                      className="text-red-500 text-xs mt-1"
+                      className="text-blue-500 text-xs mt-1"
                     />
                   </div>
 
@@ -154,7 +153,7 @@ const AboutTopsection = () => {
                       disabled={
                         !values.imageurl || !values.title || !values.subtitle
                       }
-                      className="w-full bg-red-600 hover:bg-red-700 disabled:bg-gray-400 text-white py-3 rounded-xl font-medium transition"
+                      className="w-full bg-blue-900 hover:bg-blue-700 disabled:bg-gray-400 text-white py-3 rounded-xl font-medium transition"
                     >
                       Save Top Hero Section
                     </button>

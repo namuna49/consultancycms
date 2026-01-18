@@ -51,7 +51,7 @@ function Slider() {
       name: "Study Abroad",
       icon: <FiGlobe size={20} />,
       dropdown: [
-        { name: "Countries", path: "/study-abroad/countries" },
+        { name: "Study Abroad", path: "/studyabroad" },
         { name: "Guides", path: "/study-abroad/guides" },
       ],
     },
@@ -199,7 +199,7 @@ function Slider() {
                   </div>
                 )}
               </Link>
-            )
+            ),
           )}
         </nav>
       </aside>
